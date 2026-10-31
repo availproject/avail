@@ -443,6 +443,14 @@ pub mod pallet {
 			blob_txs_summary: BoundedBlobTxSummaries,
 		) -> DispatchResult {
 			ensure_none(origin)?;
+			for summary in &blob_txs_summary {
+				for (_, _, peer_id, _) in &summary.ownership {
+					ensure!(
+						core::str::from_utf8(peer_id.as_slice()).is_ok(),
+						Error::<T>::InvalidPeerIdEncoding
+					);
+				}
+			}
 			let actual_bytes = blob_txs_summary.encoded_size() as u32;
 			let prepaid_entries = PrepaidBlobSummaryEntryCount::<T>::get();
 			let prepaid_bytes = PrepaidBlobSummaryEncodedBytes::<T>::get();
@@ -475,7 +483,7 @@ pub mod pallet {
 
 			PrepaidBlobSummaryEncodedBytes::<T>::kill();
 			PrepaidBlobSummaryEntryCount::<T>::kill();
-			// All the checks are done client side by validators
+			// Ownership attestations are checked client side by validators.
 			drop(blob_txs_summary);
 
 			Ok(())
@@ -850,6 +858,8 @@ pub mod pallet {
 		TooManyBlobTransactions,
 		/// The FRI commitment must be exactly 32 bytes.
 		InvalidCommitmentLength,
+		/// A blob ownership peer ID contains invalid UTF-8.
+		InvalidPeerIdEncoding,
 	}
 
 	#[pallet::genesis_config]

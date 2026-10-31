@@ -285,6 +285,72 @@ mod submit_blob_txs_summary {
 	use frame_support::traits::Get;
 	use frame_support::weights::RuntimeDbWeight;
 
+	fn summary_with_peer_ids(peer_ids: &[&[u8]], success: bool) -> crate::BlobTxSummaryRuntime {
+		crate::BlobTxSummaryRuntime {
+			hash: H256::repeat_byte(1),
+			tx_index: 0,
+			success,
+			reason: None,
+			ownership: peer_ids
+				.iter()
+				.map(|peer_id| {
+					(
+						sp_runtime::AccountId32::new([1; 32]),
+						sp_core::sr25519::Public::from_raw([2; 32]).into(),
+						peer_id.to_vec().try_into().unwrap(),
+						vec![0; 64].try_into().unwrap(),
+					)
+				})
+				.collect::<Vec<_>>()
+				.try_into()
+				.unwrap(),
+			eval_proof: None,
+		}
+	}
+
+	#[test]
+	fn accepts_valid_utf8_peer_ids() {
+		new_test_ext().execute_with(|| {
+			let summary =
+				summary_with_peer_ids(&[b"12D3KooWValidPeer", b"12D3KooWOtherPeer"], true);
+			assert_ok!(DataAvailability::submit_blob_txs_summary(
+				RawOrigin::None.into(),
+				64,
+				1,
+				vec![summary].try_into().unwrap(),
+			));
+		});
+	}
+
+	#[test_case::test_case(true; "successful summary")]
+	#[test_case::test_case(false; "failed summary")]
+	fn rejects_non_utf8_peer_ids_without_clearing_prepaid_accounting(success: bool) {
+		use codec::{Decode, Encode};
+
+		new_test_ext().execute_with(|| {
+			crate::PrepaidBlobSummaryEntryCount::<Test>::put(2);
+			crate::PrepaidBlobSummaryEncodedBytes::<Test>::put(1024);
+			let valid = summary_with_peer_ids(&[b"12D3KooWValidPeer"], true);
+			let mut malformed =
+				summary_with_peer_ids(&[b"12D3KooWValidPeer", &[0xff, 0xfe]], success);
+			malformed.hash = H256::repeat_byte(2);
+			malformed.tx_index = 1;
+			// The bounded runtime type accepts these bytes through SCALE decoding.
+			let malformed =
+				crate::BlobTxSummaryRuntime::decode(&mut &malformed.encode()[..]).unwrap();
+
+			assert_noop!(
+				DataAvailability::submit_blob_txs_summary(
+					RawOrigin::None.into(),
+					128,
+					2,
+					vec![valid, malformed].try_into().unwrap(),
+				),
+				Error::InvalidPeerIdEncoding
+			);
+		});
+	}
+
 	#[test]
 	fn weight_accounts_for_encoded_summary_size() {
 		let small = <() as WeightInfo>::submit_blob_txs_summary(1, 1024);
