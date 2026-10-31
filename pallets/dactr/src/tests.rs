@@ -361,7 +361,7 @@ mod submit_blob_txs_summary {
 	}
 
 	#[test]
-	fn summary_conversion_rejects_oversized_proof() {
+	fn summary_conversion_marks_oversized_proof_failed() {
 		let result = crate::BlobTxSummaryRuntime::convert_into(vec![(
 			H256::zero(),
 			0,
@@ -369,8 +369,59 @@ mod submit_blob_txs_summary {
 			None,
 			Vec::new(),
 			Some(vec![0u8; crate::types::MAX_EVAL_PROOF_SIZE as usize + 1]),
-		)]);
-		assert_eq!(result, Err(crate::SummaryConversionError::ProofTooLong));
+		)])
+		.unwrap();
+		assert_eq!(result.len(), 1);
+		assert!(!result[0].success);
+		assert!(result[0].eval_proof.is_none());
+	}
+
+	#[test_case::test_case(129, 1; "oversized peer ID")]
+	#[test_case::test_case(16, 101; "too many owners")]
+	fn summary_conversion_preserves_other_entries_when_ownership_is_malformed(
+		peer_id_len: usize,
+		owner_count: usize,
+	) {
+		let owner = (
+			sp_runtime::AccountId32::new([1; 32]),
+			sp_core::sr25519::Public::from_raw([2; 32]).into(),
+			"p".repeat(peer_id_len),
+			vec![0; 64],
+		);
+		let result = crate::BlobTxSummaryRuntime::convert_into(vec![
+			(H256::repeat_byte(1), 0, true, None, Vec::new(), None),
+			(
+				H256::repeat_byte(2),
+				1,
+				false,
+				Some("Blob not stored".into()),
+				Vec::new(),
+				None,
+			),
+			(
+				H256::repeat_byte(3),
+				2,
+				true,
+				None,
+				vec![owner; owner_count],
+				None,
+			),
+		])
+		.unwrap();
+
+		assert_eq!(result.len(), 3);
+		assert!(result[0].success);
+		assert!(!result[1].success);
+		assert_eq!(
+			result[1].reason.as_ref().map(|reason| reason.as_slice()),
+			Some(b"Blob not stored".as_slice())
+		);
+		assert_eq!(result[2].hash, H256::repeat_byte(3));
+		assert_eq!(result[2].tx_index, 2);
+		assert!(!result[2].success);
+		assert!(result[2].reason.is_some());
+		assert!(result[2].ownership.is_empty());
+		assert!(result[2].eval_proof.is_none());
 	}
 
 	#[test]

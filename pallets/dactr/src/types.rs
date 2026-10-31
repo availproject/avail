@@ -119,38 +119,53 @@ impl BlobTxSummaryRuntime {
 		)>,
 	) -> Result<BoundedBlobTxSummaries, SummaryConversionError> {
 		let summaries = input.into_iter().map(
-			|(hash, tx_index, success, reason, ownership, eval_proof)| -> Result<_, SummaryConversionError> {
-				let ownership = ownership
-					.into_iter()
-					.map(|(account, authority, peer_id, signature)| {
-						Ok((
-							account,
-							authority,
-							BoundedEncodedPeerId::try_from(peer_id.into_bytes())
-								.map_err(|_| SummaryConversionError::PeerIdTooLong)?,
-							BoundedOwnershipSignature::try_from(signature)
-								.map_err(|_| SummaryConversionError::SignatureTooLong)?,
-						))
+			|(hash, tx_index, success, reason, ownership, eval_proof)| {
+				let converted = (|| -> Result<_, SummaryConversionError> {
+					let ownership = ownership
+						.into_iter()
+						.map(|(account, authority, peer_id, signature)| {
+							Ok((
+								account,
+								authority,
+								BoundedEncodedPeerId::try_from(peer_id.into_bytes())
+									.map_err(|_| SummaryConversionError::PeerIdTooLong)?,
+								BoundedOwnershipSignature::try_from(signature)
+									.map_err(|_| SummaryConversionError::SignatureTooLong)?,
+							))
+						})
+						.collect::<Result<Vec<_>, SummaryConversionError>>()?;
+					Ok(BlobTxSummaryRuntime {
+						hash,
+						tx_index,
+						success,
+						reason: reason
+							.map(|reason| BoundedBlobSummaryReason::try_from(reason.into_bytes()))
+							.transpose()
+							.map_err(|_| SummaryConversionError::ReasonTooLong)?,
+						ownership: BoundedBlobOwnerships::try_from(ownership)
+							.map_err(|_| SummaryConversionError::TooManyOwners)?,
+						eval_proof: eval_proof
+							.map(BoundedEvalProof::try_from)
+							.transpose()
+							.map_err(|_| SummaryConversionError::ProofTooLong)?,
 					})
-					.collect::<Result<Vec<_>, SummaryConversionError>>()?;
-				Ok(BlobTxSummaryRuntime {
-					hash,
-					tx_index,
-					success,
-					reason: reason
-						.map(|reason| BoundedBlobSummaryReason::try_from(reason.into_bytes()))
-						.transpose()
-						.map_err(|_| SummaryConversionError::ReasonTooLong)?,
-					ownership: BoundedBlobOwnerships::try_from(ownership)
-						.map_err(|_| SummaryConversionError::TooManyOwners)?,
-					eval_proof: eval_proof
-						.map(BoundedEvalProof::try_from)
-						.transpose()
-						.map_err(|_| SummaryConversionError::ProofTooLong)?,
+				})();
+				converted.unwrap_or_else(|error| {
+					log::warn!(target: crate::LOG_TARGET, "Unable to encode blob summary for {:?} at index {}: {:?}; marking blob failed", hash, tx_index, error);
+					BlobTxSummaryRuntime {
+						hash,
+						tx_index,
+						success: false,
+						reason: Some(BoundedBlobSummaryReason::truncate_from(
+							b"Blob summary conversion failed".to_vec(),
+						)),
+						ownership: Default::default(),
+						eval_proof: None,
+					}
 				})
 			}
 		);
-		let summaries = summaries.collect::<Result<Vec<_>, _>>()?;
+		let summaries = summaries.collect::<Vec<_>>();
 		BoundedBlobTxSummaries::try_from(summaries)
 			.map_err(|_| SummaryConversionError::TooManySummaries)
 	}

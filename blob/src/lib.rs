@@ -31,7 +31,7 @@ use crate::{
 use anyhow::{anyhow, Result};
 use avail_fri::FriParamsVersion;
 use codec::{Decode, Encode};
-use da_control::BlobRuntimeParameters;
+use da_control::{BlobRuntimeParameters, MAX_ENCODED_PEER_ID_SIZE};
 use da_runtime::apis::BlobApi;
 use futures::channel::oneshot;
 use sc_client_api::HeaderBackend;
@@ -315,6 +315,16 @@ async fn handle_blob_received_notification<Block>(
 			tracing::error!("Could not get expected address from signer");
 			return;
 		};
+		if ownership.address != expected_address
+			|| ownership.encoded_peer_id.len() > MAX_ENCODED_PEER_ID_SIZE as usize
+		{
+			tracing::warn!(
+				target: LOG_TARGET,
+				"Received malformed ownership for blob {:?}: claimed account {:?}, signer account {:?}, peer ID length {}; ignoring notification",
+				blob_received.hash, ownership.address, expected_address, ownership.encoded_peer_id.len(),
+			);
+			return;
+		}
 		let expected_payload = build_signature_payload(
 			blob_received.hash,
 			[expected_address.encode(), b"stored".to_vec()].concat(),
@@ -942,6 +952,16 @@ async fn handle_blob_stored_notification<Block>(
 		tracing::error!("Could not find address associated to babe key");
 		return;
 	};
+	if blob_stored.ownership_entry.address != address
+		|| blob_stored.ownership_entry.encoded_peer_id.len() > MAX_ENCODED_PEER_ID_SIZE as usize
+	{
+		tracing::warn!(
+			target: LOG_TARGET,
+			"Received malformed ownership for blob {:?}: claimed account {:?}, signer account {:?}, peer ID length {}; ignoring notification",
+			blob_stored.hash, blob_stored.ownership_entry.address, address, blob_stored.ownership_entry.encoded_peer_id.len(),
+		);
+		return;
+	}
 	let expected_payload = build_signature_payload(
 		blob_stored.hash,
 		[address.encode(), b"stored".to_vec()].concat(),
