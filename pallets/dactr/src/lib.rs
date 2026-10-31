@@ -671,12 +671,24 @@ pub mod pallet {
 			Ok(().into())
 		}
 
+		/// Refund deposits and remove up to `limit` pending blob-offence records.
 		#[pallet::call_index(10)]
-		#[pallet::weight(T::WeightInfo::clear_blob_offence_records())]
-		pub fn clear_blob_offence_records(origin: OriginFor<T>) -> DispatchResultWithPostInfo {
+		#[pallet::weight(weight_helper::clear_blob_offence_records::<T>(*limit))]
+		pub fn clear_blob_offence_records(
+			origin: OriginFor<T>,
+			limit: u32,
+		) -> DispatchResultWithPostInfo {
 			ensure_root(origin)?;
 
-			let _ = BlobOffenceRecords::<T>::clear(u32::max_value(), None);
+			for (_, record) in BlobOffenceRecords::<T>::drain().take(limit as usize) {
+				for voucher in &record.vouches {
+					if let Ok(validator) =
+						T::AccountId::decode(&mut &voucher.validator.encode()[..])
+					{
+						Self::return_vouch_fee(&validator, None);
+					}
+				}
+			}
 
 			Ok(().into())
 		}
@@ -974,6 +986,19 @@ impl<T: Config> Pallet<T> {
 pub mod weight_helper {
 	use super::*;
 	use codec::MaxEncodedLen;
+
+	/// Bound clearing and refunds by the requested record limit, without scanning storage.
+	pub fn clear_blob_offence_records<T: Config>(limit: u32) -> Weight {
+		let per_record = T::WeightInfo::clear_blob_offence_records()
+			// Conservatively budget registration's weight for every possible deposit refund.
+			.saturating_add(
+				T::WeightInfo::register_blob_offence()
+					.saturating_mul(T::MaxVouchesPerRecord::get().into()),
+			);
+		per_record
+			.saturating_mul(limit.into())
+			.saturating_add(<T as frame_system::Config>::DbWeight::get().reads(1))
+	}
 
 	/// Conservative evaluation-proof projection derived from measurements for each blob-size band.
 	/// The 768 KiB bound remains a decoding-safety ceiling, rather than the amount charged to every

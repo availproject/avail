@@ -950,11 +950,20 @@ mod register_blob_offence {
 
 mod clear_blob_offence_records {
 	use super::*;
-	use crate::BlobOffenceRecords;
+	use crate::{
+		mock::{Balances, BlobVouchFeeReserve},
+		BlobOffenceRecords,
+	};
+	use avail_core::currency::AVAIL;
+	use frame_support::traits::ReservableCurrency;
 
 	#[test]
 	fn clear_blob_offence_records() {
 		new_test_ext().execute_with(|| {
+			BlobVouchFeeReserve::set(&AVAIL);
+			// This reserve is unrelated to offence reporting and must remain untouched.
+			assert_ok!(Balances::reserve(&ALICE, AVAIL));
+			let original_balances = [Balances::free_balance(ALICE), Balances::free_balance(2)];
 			for _ in 0..5 {
 				let key = crate::OffenceKey {
 					kind: crate::BlobOffenceKind::SummaryNbBlobMismatch,
@@ -962,12 +971,27 @@ mod clear_blob_offence_records {
 					blob_hash: Some(H256::random()),
 					missing_validator: None,
 				};
-				let record = crate::OffenceRecord::<Test>::new(
+				let mut record = crate::OffenceRecord::<Test>::new(
 					key.kind.clone(),
 					key.block_hash,
 					key.blob_hash.clone(),
 					key.missing_validator.clone(),
 				);
+				for reporter in [ALICE, 2] {
+					assert_ok!(DataAvailability::reserve_vouch_fee(&reporter));
+					let mut account = [0; 32];
+					account[..8].copy_from_slice(&reporter.to_le_bytes());
+					record
+						.vouches
+						.try_push(crate::ValidatorVoucher {
+							validator: account.into(),
+							key: sp_core::sr25519::Public::from_h256(H256::zero()),
+							session_index: 0,
+							signature: sp_core::sr25519::Signature::from_raw([0; 64]),
+							block_author: account.into(),
+						})
+						.unwrap();
+				}
 				BlobOffenceRecords::<Test>::insert(key, record);
 			}
 
@@ -975,12 +999,44 @@ mod clear_blob_offence_records {
 				.collect::<Vec<_>>()
 				.is_empty());
 
+			assert_ok!(DataAvailability::clear_blob_offence_records(
+				RawOrigin::Root.into(),
+				0
+			));
+			assert_eq!(BlobOffenceRecords::<Test>::iter().count(), 5);
+			assert_eq!(Balances::reserved_balance(ALICE), 6 * AVAIL);
+			assert_eq!(Balances::reserved_balance(2), 5 * AVAIL);
+
+			assert_ok!(DataAvailability::clear_blob_offence_records(
+				RawOrigin::Root.into(),
+				1
+			));
+			assert_eq!(BlobOffenceRecords::<Test>::iter().count(), 4);
+			assert_eq!(Balances::reserved_balance(ALICE), 5 * AVAIL);
+			assert_eq!(Balances::reserved_balance(2), 4 * AVAIL);
+
 			let root: RuntimeOrigin = RawOrigin::Root.into();
-			assert_ok!(DataAvailability::clear_blob_offence_records(root));
+			assert_ok!(DataAvailability::clear_blob_offence_records(root, 5));
 
 			assert!(BlobOffenceRecords::<Test>::iter()
 				.collect::<Vec<_>>()
 				.is_empty());
+			assert_eq!(Balances::reserved_balance(ALICE), AVAIL);
+			assert_eq!(Balances::reserved_balance(2), 0);
+			assert_eq!(
+				[Balances::free_balance(ALICE), Balances::free_balance(2)],
+				original_balances
+			);
+
+			assert_ok!(DataAvailability::clear_blob_offence_records(
+				RawOrigin::Root.into(),
+				5
+			));
+			assert_eq!(Balances::reserved_balance(ALICE), AVAIL);
+			assert_eq!(
+				[Balances::free_balance(ALICE), Balances::free_balance(2)],
+				original_balances
+			);
 		});
 	}
 
@@ -988,7 +1044,7 @@ mod clear_blob_offence_records {
 	fn bad_origin() {
 		new_test_ext().execute_with(|| {
 			let alice: RuntimeOrigin = RawOrigin::Signed(ALICE).into();
-			let res = DataAvailability::clear_blob_offence_records(alice);
+			let res = DataAvailability::clear_blob_offence_records(alice, 5);
 			assert_noop!(res, sp_runtime::DispatchError::BadOrigin);
 		});
 	}
