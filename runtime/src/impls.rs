@@ -2,12 +2,12 @@ use crate::constants::balances::ExistentialDeposit;
 use crate::constants::currency::deposit;
 use crate::{
 	constants, prod_or_fast, voter_bags, weights, AccountId, AccountIndex, Babe, Balances, Block,
-	BlockNumber, ElectionProviderMultiPhase, Everything, Hash, Header, Historical, ImOnline,
-	ImOnlineId, Index, Indices, Moment, NominationPools, Offences, OriginCaller, PalletInfo,
-	Preimage, ReserveIdentifier, Runtime, RuntimeCall, RuntimeEvent, RuntimeFreezeReason,
-	RuntimeHoldReason, RuntimeOrigin, RuntimeVersion, Session, SessionKeys, Signature, Staking,
-	System, Timestamp, TransactionPayment, Treasury, TxPause, UncheckedExtrinsic, VoterList,
-	MINUTES, SLOT_DURATION, VERSION,
+	BlockNumber, ElectionProviderMultiPhase, Hash, Header, Historical, ImOnline, ImOnlineId, Index,
+	Indices, Moment, NominationPools, Offences, OriginCaller, PalletInfo, Preimage,
+	ReserveIdentifier, Runtime, RuntimeCall, RuntimeEvent, RuntimeFreezeReason, RuntimeHoldReason,
+	RuntimeOrigin, RuntimeVersion, Session, SessionKeys, Signature, Staking, System, Timestamp,
+	TransactionPayment, Treasury, TxPause, UncheckedExtrinsic, VoterList, MINUTES, SLOT_DURATION,
+	VERSION,
 };
 use avail_core::currency::{Balance, AVAIL, CENTS, NANO_AVAIL, PICO_AVAIL};
 use avail_core::FriParamsVersion;
@@ -882,6 +882,17 @@ parameter_types! {
 		);
 }
 
+pub struct RejectIndexClaim;
+
+impl Contains<RuntimeCall> for RejectIndexClaim {
+	fn contains(call: &RuntimeCall) -> bool {
+		!matches!(
+			call,
+			RuntimeCall::Indices(pallet_indices::Call::claim { .. })
+		)
+	}
+}
+
 // Configure FRAME pallets to include in runtime.
 #[derive_impl(frame_system::config_preludes::SolochainDefaultConfig as frame_system::DefaultConfig)]
 impl frame_system::Config for Runtime {
@@ -891,7 +902,7 @@ impl frame_system::Config for Runtime {
 	/// The identifier used to distinguish between accounts.
 	type AccountId = AccountId;
 	/// The basic call filter to use in dispatchable.
-	type BaseCallFilter = InsideBoth<Everything, TxPause>;
+	type BaseCallFilter = InsideBoth<RejectIndexClaim, TxPause>;
 	/// The Block type used by the runtime
 	type Block = Block;
 	/// Maximum number of block number to block hash mappings to keep (oldest pruned first).
