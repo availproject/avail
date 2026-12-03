@@ -545,9 +545,17 @@ where
 				summary
 					.ownership
 					.into_iter()
-					.map(|(_addr, _babe_key, encoded_peer_id, _sig)| {
-						String::from_utf8(encoded_peer_id.to_vec())
-							.expect("runtime only accepts UTF-8 peer IDs")
+					.filter_map(|(addr, _babe_key, encoded_peer_id, _sig)| {
+						match String::from_utf8(encoded_peer_id.to_vec()) {
+							Ok(peer_id) => Some(peer_id),
+							Err(error) => {
+								tracing::warn!(
+									"Received malformed peer ID from block {:?} for blob {:?}, claimed owner {:?}: {}; skipping ownership entry",
+									at_hash, blob_hash, addr, error,
+								);
+								None
+							},
+						}
 					})
 					.collect()
 			} else {

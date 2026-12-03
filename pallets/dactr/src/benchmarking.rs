@@ -207,7 +207,7 @@ mod benchmarks {
 		use sp_core::sr25519::{Public, Signature};
 		use sp_runtime::AccountId32;
 
-		let origin = RawOrigin::None;
+		let origin = RawOrigin::Authorized;
 
 		let offence_key = crate::OffenceKey {
 			kind: crate::BlobOffenceKind::SummaryNbBlobMismatch,
@@ -271,7 +271,7 @@ mod benchmarks {
 			.is_empty());
 
 		#[extrinsic_call]
-		_(origin);
+		_(origin, 10);
 
 		// Verify everything has been cleared
 		assert!(crate::BlobOffenceRecords::<T>::iter()

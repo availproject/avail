@@ -28,6 +28,7 @@ use sp_runtime::{
 };
 use sp_std::vec::Vec;
 use sp_transaction_pool::runtime_api::TaggedTransactionQueue;
+use std::io::Read;
 use std::time::Duration;
 use std::time::{SystemTime, UNIX_EPOCH};
 use std::{collections::BTreeMap, io::Write, sync::Arc};
@@ -750,7 +751,49 @@ pub fn zstd_compress(data: &[u8], level: i32) -> Result<Vec<u8>, std::io::Error>
 }
 
 pub fn zstd_decompress(data: &[u8]) -> Result<Vec<u8>, std::io::Error> {
-	zstd::decode_all(data)
+	let limit = da_control::MAX_BLOB_SIZE + 1024;
+	let mut out = Vec::new();
+	// Read one extra byte to detect oversized output without expanding the whole response.
+	zstd::Decoder::new(data)?
+		.take(limit + 1)
+		.read_to_end(&mut out)?;
+	if out.len() as u64 > limit {
+		return Err(std::io::Error::new(
+			std::io::ErrorKind::InvalidData,
+			"decompressed blob exceeds maximum allowed size",
+		));
+	}
+	Ok(out)
+}
+
+#[cfg(test)]
+mod zstd_decompression_tests {
+	use super::zstd_compress;
+	use crate::types::CompressedBlob;
+	use std::io::ErrorKind;
+
+	const LIMIT: usize = (da_control::MAX_BLOB_SIZE + 1024) as usize;
+
+	#[test]
+	fn accepts_blob_at_decompressed_size_limit() {
+		let data = vec![0; LIMIT];
+		let blob = CompressedBlob::new_zstd_compressed(&data, 1).unwrap();
+		assert_eq!(blob.data().unwrap().as_slice(), data.as_slice());
+	}
+
+	#[test]
+	fn rejects_blob_above_decompressed_size_limit() {
+		let blob = CompressedBlob::new_zstd_compressed(&vec![0; LIMIT + 1], 1).unwrap();
+		assert!(blob.raw_data().len() < 32 * 1024);
+		assert_eq!(blob.data().unwrap_err().kind(), ErrorKind::InvalidData);
+	}
+
+	#[test]
+	fn rejects_concatenated_frames_above_decompressed_size_limit() {
+		let frame = zstd_compress(&vec![0; LIMIT / 2 + 1], 1).unwrap();
+		let blob = CompressedBlob::Zstd([frame.as_slice(), frame.as_slice()].concat());
+		assert_eq!(blob.data().unwrap_err().kind(), ErrorKind::InvalidData);
+	}
 }
 
 pub fn extract_signer_and_nonce(uxt: &UncheckedExtrinsic) -> Option<(AccountId32, u32)> {

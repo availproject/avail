@@ -299,12 +299,23 @@ where
 				let ownership = s
 					.ownership
 					.iter()
-					.map(|(a, b, c, d)| OwnershipEntry {
-						address: a.clone(),
-						babe_key: b.clone(),
-						encoded_peer_id: String::from_utf8(c.to_vec())
-							.expect("runtime only accepts UTF-8 peer IDs"),
-						signature: d.to_vec(),
+					.filter_map(|(a, b, c, d)| {
+						let encoded_peer_id = match String::from_utf8(c.to_vec()) {
+							Ok(peer_id) => peer_id,
+							Err(error) => {
+								log::warn!(
+									"Received malformed peer ID from block {:?} for blob {:?}, claimed owner {:?}: {}; skipping ownership entry",
+									block_hash, s.hash, a, error,
+								);
+								return None;
+							},
+						};
+						Some(OwnershipEntry {
+							address: a.clone(),
+							babe_key: b.clone(),
+							encoded_peer_id,
+							signature: d.to_vec(),
+						})
 					})
 					.collect();
 

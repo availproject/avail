@@ -95,6 +95,7 @@ impl pallet_transaction_payment::Config for Test {
 
 parameter_types! {
 	pub const MaxReserves: u32 = 2;
+	pub storage BlobVouchFeeReserve: Balance = 0;
 }
 
 #[derive_impl(pallet_balances::config_preludes::TestDefaultConfig as pallet_balances::DefaultConfig)]
@@ -113,7 +114,8 @@ impl pallet_utility::Config for Test {
 
 #[derive_impl(da_control::config_preludes::TestDefaultConfig)]
 impl da_control::Config for Test {
-	type Currency = ();
+	type Currency = Balances;
+	type BlobVouchFeeReserve = BlobVouchFeeReserve;
 	type ValidatorSet = DummyValidatorSet<Test>;
 	type ReportOffence = ();
 }
