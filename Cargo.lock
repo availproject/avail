@@ -1052,7 +1052,7 @@ dependencies = [
 [[package]]
 name = "avail-core"
 version = "0.6.2"
-source = "git+https://github.com/availproject/avail-core.git?rev=d6cfb9d70e8da22bdcc23ac96f0c617a9a5914ad#d6cfb9d70e8da22bdcc23ac96f0c617a9a5914ad"
+source = "git+https://github.com/availproject/avail-core.git?rev=f7e8e15636b527beed0b0de0c1065592c0654a1a#f7e8e15636b527beed0b0de0c1065592c0654a1a"
 dependencies = [
  "binary-merkle-tree",
  "blake2b_simd",
@@ -1086,7 +1086,7 @@ dependencies = [
 [[package]]
 name = "avail-fri"
 version = "0.1.0"
-source = "git+https://github.com/availproject/avail-core.git?rev=d6cfb9d70e8da22bdcc23ac96f0c617a9a5914ad#d6cfb9d70e8da22bdcc23ac96f0c617a9a5914ad"
+source = "git+https://github.com/availproject/avail-core.git?rev=f7e8e15636b527beed0b0de0c1065592c0654a1a#f7e8e15636b527beed0b0de0c1065592c0654a1a"
 dependencies = [
  "avail-core",
  "binius-field",
@@ -1346,7 +1346,7 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 [[package]]
 name = "binary-merkle-tree"
 version = "13.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "hash-db",
  "log",
@@ -2858,7 +2858,7 @@ dependencies = [
 [[package]]
 name = "cumulus-client-parachain-inherent"
 version = "0.26.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "cumulus-primitives-core",
@@ -2869,7 +2869,7 @@ dependencies = [
  "sc-client-api",
  "sc-consensus-babe",
  "sc-network-types",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-inherents",
  "sp-runtime",
  "sp-state-machine",
@@ -2880,7 +2880,7 @@ dependencies = [
 [[package]]
 name = "cumulus-pallet-parachain-system"
 version = "0.29.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "bytes",
@@ -2906,7 +2906,7 @@ dependencies = [
  "sp-api",
  "sp-consensus-babe",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-externalities",
  "sp-inherents",
  "sp-io",
@@ -2923,7 +2923,7 @@ dependencies = [
 [[package]]
 name = "cumulus-pallet-parachain-system-proc-macro"
 version = "0.6.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-crate 3.5.0",
  "proc-macro2",
@@ -2934,7 +2934,7 @@ dependencies = [
 [[package]]
 name = "cumulus-primitives-core"
 version = "0.26.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "polkadot-core-primitives",
@@ -2951,7 +2951,7 @@ dependencies = [
 [[package]]
 name = "cumulus-primitives-parachain-inherent"
 version = "0.26.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "cumulus-primitives-core",
@@ -2965,7 +2965,7 @@ dependencies = [
 [[package]]
 name = "cumulus-primitives-proof-size-hostfunction"
 version = "0.20.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "sp-externalities",
  "sp-runtime-interface",
@@ -2975,7 +2975,7 @@ dependencies = [
 [[package]]
 name = "cumulus-relay-chain-interface"
 version = "0.32.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "cumulus-primitives-core",
@@ -2996,7 +2996,7 @@ dependencies = [
 [[package]]
 name = "cumulus-test-relay-sproof-builder"
 version = "0.27.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "cumulus-primitives-core",
  "parity-scale-codec",
@@ -4456,7 +4456,7 @@ checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 [[package]]
 name = "fork-tree"
 version = "12.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
 ]
@@ -4492,7 +4492,7 @@ dependencies = [
 [[package]]
 name = "frame-benchmarking"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "anyhow",
  "frame-support",
@@ -4517,7 +4517,7 @@ dependencies = [
 [[package]]
 name = "frame-benchmarking-cli"
 version = "58.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "Inflector",
  "anyhow",
@@ -4561,7 +4561,7 @@ dependencies = [
  "sp-block-builder",
  "sp-blockchain",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-database",
  "sp-externalities",
  "sp-genesis-builder",
@@ -4603,7 +4603,7 @@ dependencies = [
 [[package]]
 name = "frame-election-provider-solution-type"
 version = "13.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-crate 3.5.0",
  "proc-macro2",
@@ -4614,7 +4614,7 @@ dependencies = [
 [[package]]
 name = "frame-election-provider-support"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-election-provider-solution-type",
  "frame-support",
@@ -4631,7 +4631,7 @@ dependencies = [
 [[package]]
 name = "frame-executive"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "aquamarine",
  "frame-support",
@@ -4661,7 +4661,7 @@ dependencies = [
 [[package]]
 name = "frame-remote-externalities"
 version = "0.60.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "futures",
  "indicatif",
@@ -4671,7 +4671,7 @@ dependencies = [
  "rand 0.8.7",
  "serde",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-io",
  "sp-runtime",
  "sp-state-machine",
@@ -4683,7 +4683,7 @@ dependencies = [
 [[package]]
 name = "frame-storage-access-test-runtime"
 version = "0.10.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "cumulus-pallet-parachain-system",
  "parity-scale-codec",
@@ -4697,7 +4697,7 @@ dependencies = [
 [[package]]
 name = "frame-support"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "aquamarine",
  "array-bytes 7.1.0",
@@ -4739,7 +4739,7 @@ dependencies = [
 [[package]]
 name = "frame-support-procedural"
 version = "40.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "Inflector",
  "cfg-expr",
@@ -4752,14 +4752,14 @@ dependencies = [
  "proc-macro-warning",
  "proc-macro2",
  "quote",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "syn 2.0.119",
 ]
 
 [[package]]
 name = "frame-support-procedural-tools"
 version = "10.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support-procedural-tools-derive",
  "proc-macro-crate 3.5.0",
@@ -4771,7 +4771,7 @@ dependencies = [
 [[package]]
 name = "frame-support-procedural-tools-derive"
 version = "11.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -4844,7 +4844,7 @@ dependencies = [
 [[package]]
 name = "frame-try-runtime"
 version = "0.54.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "parity-scale-codec",
@@ -7599,7 +7599,7 @@ dependencies = [
 [[package]]
 name = "mmr-rpc"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "jsonrpsee",
  "parity-scale-codec",
@@ -8625,7 +8625,7 @@ dependencies = [
 [[package]]
 name = "pallet-accumulate-and-forward"
 version = "0.4.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8639,7 +8639,7 @@ dependencies = [
 [[package]]
 name = "pallet-asset-conversion"
 version = "31.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8657,7 +8657,7 @@ dependencies = [
 [[package]]
 name = "pallet-authority-discovery"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "frame-system",
@@ -8672,7 +8672,7 @@ dependencies = [
 [[package]]
 name = "pallet-authorship"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "frame-system",
@@ -8685,7 +8685,7 @@ dependencies = [
 [[package]]
 name = "pallet-babe"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8708,7 +8708,7 @@ dependencies = [
 [[package]]
 name = "pallet-bags-list"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "aquamarine",
  "docify",
@@ -8729,7 +8729,7 @@ dependencies = [
 [[package]]
 name = "pallet-balances"
 version = "50.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -8745,7 +8745,7 @@ dependencies = [
 [[package]]
 name = "pallet-broker"
 version = "0.28.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bitvec",
  "frame-benchmarking",
@@ -8763,7 +8763,7 @@ dependencies = [
 [[package]]
 name = "pallet-collective"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -8780,7 +8780,7 @@ dependencies = [
 [[package]]
 name = "pallet-election-provider-multi-phase"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-election-provider-support",
@@ -8792,7 +8792,7 @@ dependencies = [
  "scale-info",
  "sp-arithmetic",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-io",
  "sp-npos-elections",
  "sp-runtime",
@@ -8802,7 +8802,7 @@ dependencies = [
 [[package]]
 name = "pallet-grandpa"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8824,7 +8824,7 @@ dependencies = [
 [[package]]
 name = "pallet-identity"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "enumflags2",
  "frame-benchmarking",
@@ -8840,7 +8840,7 @@ dependencies = [
 [[package]]
 name = "pallet-im-online"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8859,7 +8859,7 @@ dependencies = [
 [[package]]
 name = "pallet-indices"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8891,7 +8891,7 @@ dependencies = [
 [[package]]
 name = "pallet-message-queue"
 version = "52.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "environmental",
  "frame-benchmarking",
@@ -8910,7 +8910,7 @@ dependencies = [
 [[package]]
 name = "pallet-mmr"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "parity-scale-codec",
@@ -8922,7 +8922,7 @@ dependencies = [
 [[package]]
 name = "pallet-multisig"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "parity-scale-codec",
@@ -8933,7 +8933,7 @@ dependencies = [
 [[package]]
 name = "pallet-nomination-pools"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "frame-system",
@@ -8951,7 +8951,7 @@ dependencies = [
 [[package]]
 name = "pallet-nomination-pools-runtime-api"
 version = "45.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "pallet-nomination-pools",
  "parity-scale-codec",
@@ -8961,7 +8961,7 @@ dependencies = [
 [[package]]
 name = "pallet-offences"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "frame-system",
@@ -8976,7 +8976,7 @@ dependencies = [
 [[package]]
 name = "pallet-preimage"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -8992,7 +8992,7 @@ dependencies = [
 [[package]]
 name = "pallet-proxy"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "polkadot-sdk-frame",
@@ -9002,7 +9002,7 @@ dependencies = [
 [[package]]
 name = "pallet-scheduler"
 version = "50.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -9019,7 +9019,7 @@ dependencies = [
 [[package]]
 name = "pallet-session"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-support",
  "frame-system",
@@ -9041,7 +9041,7 @@ dependencies = [
 [[package]]
 name = "pallet-session-benchmarking"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -9057,7 +9057,7 @@ dependencies = [
 [[package]]
 name = "pallet-staking"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-election-provider-support",
@@ -9079,7 +9079,7 @@ dependencies = [
 [[package]]
 name = "pallet-staking-reward-curve"
 version = "11.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-crate 3.5.0",
  "proc-macro2",
@@ -9090,7 +9090,7 @@ dependencies = [
 [[package]]
 name = "pallet-staking-reward-fn"
 version = "19.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "sp-arithmetic",
@@ -9099,7 +9099,7 @@ dependencies = [
 [[package]]
 name = "pallet-staking-runtime-api"
 version = "33.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "sp-api",
@@ -9109,7 +9109,7 @@ dependencies = [
 [[package]]
 name = "pallet-sudo"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -9124,7 +9124,7 @@ dependencies = [
 [[package]]
 name = "pallet-timestamp"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -9142,7 +9142,7 @@ dependencies = [
 [[package]]
 name = "pallet-transaction-payment"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -9158,7 +9158,7 @@ dependencies = [
 [[package]]
 name = "pallet-transaction-payment-rpc"
 version = "52.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "jsonrpsee",
  "pallet-transaction-payment-rpc-runtime-api",
@@ -9174,7 +9174,7 @@ dependencies = [
 [[package]]
 name = "pallet-transaction-payment-rpc-runtime-api"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "pallet-transaction-payment",
  "parity-scale-codec",
@@ -9186,7 +9186,7 @@ dependencies = [
 [[package]]
 name = "pallet-treasury"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -9205,7 +9205,7 @@ dependencies = [
 [[package]]
 name = "pallet-tx-pause"
 version = "30.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "parity-scale-codec",
@@ -9216,7 +9216,7 @@ dependencies = [
 [[package]]
 name = "pallet-utility"
 version = "49.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "frame-benchmarking",
  "frame-support",
@@ -9610,7 +9610,7 @@ dependencies = [
 [[package]]
 name = "polkadot-core-primitives"
 version = "24.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -9621,7 +9621,7 @@ dependencies = [
 [[package]]
 name = "polkadot-node-metrics"
 version = "32.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bs58",
  "futures",
@@ -9638,7 +9638,7 @@ dependencies = [
 [[package]]
 name = "polkadot-node-network-protocol"
 version = "32.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-channel 1.9.0",
  "async-trait",
@@ -9663,7 +9663,7 @@ dependencies = [
 [[package]]
 name = "polkadot-node-primitives"
 version = "26.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bitvec",
  "bounded-vec",
@@ -9687,7 +9687,7 @@ dependencies = [
 [[package]]
 name = "polkadot-node-subsystem-types"
 version = "32.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "derive_more 0.99.20",
@@ -9715,7 +9715,7 @@ dependencies = [
 [[package]]
 name = "polkadot-overseer"
 version = "32.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -9735,7 +9735,7 @@ dependencies = [
 [[package]]
 name = "polkadot-parachain-primitives"
 version = "23.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "bounded-collections",
@@ -9752,7 +9752,7 @@ dependencies = [
 [[package]]
 name = "polkadot-primitives"
 version = "25.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bitvec",
  "bounded-collections",
@@ -9781,7 +9781,7 @@ dependencies = [
 [[package]]
 name = "polkadot-runtime-metrics"
 version = "29.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bs58",
  "frame-benchmarking",
@@ -9793,7 +9793,7 @@ dependencies = [
 [[package]]
 name = "polkadot-runtime-parachains"
 version = "28.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bitflags 1.3.2",
  "bitvec",
@@ -9841,7 +9841,7 @@ dependencies = [
 [[package]]
 name = "polkadot-sdk-frame"
 version = "0.18.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-benchmarking",
@@ -9861,7 +9861,7 @@ dependencies = [
  "sp-consensus-aura",
  "sp-consensus-grandpa",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-genesis-builder",
  "sp-inherents",
  "sp-io",
@@ -9877,7 +9877,7 @@ dependencies = [
 [[package]]
 name = "polkadot-statement-table"
 version = "26.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "polkadot-primitives",
@@ -11331,7 +11331,7 @@ dependencies = [
 [[package]]
 name = "sc-allocator"
 version = "39.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "sp-core",
@@ -11342,7 +11342,7 @@ dependencies = [
 [[package]]
 name = "sc-authority-discovery"
 version = "0.59.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -11405,7 +11405,7 @@ dependencies = [
 [[package]]
 name = "sc-block-builder"
 version = "0.51.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "sp-api",
@@ -11420,7 +11420,7 @@ dependencies = [
 [[package]]
 name = "sc-chain-spec"
 version = "51.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "docify",
@@ -11435,7 +11435,7 @@ dependencies = [
  "serde_json",
  "sp-blockchain",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-genesis-builder",
  "sp-io",
  "sp-runtime",
@@ -11446,7 +11446,7 @@ dependencies = [
 [[package]]
 name = "sc-chain-spec-derive"
 version = "11.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-crate 3.5.0",
  "proc-macro2",
@@ -11457,7 +11457,7 @@ dependencies = [
 [[package]]
 name = "sc-cli"
 version = "0.61.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "bip39",
@@ -11499,7 +11499,7 @@ dependencies = [
 [[package]]
 name = "sc-client-api"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "fnv",
  "futures",
@@ -11525,7 +11525,7 @@ dependencies = [
 [[package]]
 name = "sc-client-db"
 version = "0.54.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "hash-db",
  "kvdb",
@@ -11552,7 +11552,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -11575,7 +11575,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-babe"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "fork-tree",
@@ -11600,7 +11600,7 @@ dependencies = [
  "sp-consensus-babe",
  "sp-consensus-slots",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-inherents",
  "sp-keystore",
  "sp-runtime",
@@ -11612,7 +11612,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-babe-rpc"
 version = "0.59.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "futures",
  "jsonrpsee",
@@ -11634,7 +11634,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-epochs"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "fork-tree",
  "parity-scale-codec",
@@ -11647,7 +11647,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-grandpa"
 version = "0.43.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "ahash 0.8.12",
  "array-bytes 7.1.0",
@@ -11682,7 +11682,7 @@ dependencies = [
  "sp-consensus",
  "sp-consensus-grandpa",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-keystore",
  "sp-runtime",
  "substrate-prometheus-endpoint",
@@ -11692,7 +11692,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-grandpa-rpc"
 version = "0.44.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "finality-grandpa",
  "futures",
@@ -11712,7 +11712,7 @@ dependencies = [
 [[package]]
 name = "sc-consensus-slots"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -11736,7 +11736,7 @@ dependencies = [
 [[package]]
 name = "sc-executor"
 version = "0.50.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "parking_lot 0.12.5",
@@ -11759,7 +11759,7 @@ dependencies = [
 [[package]]
 name = "sc-executor-common"
 version = "0.47.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "polkavm",
  "sc-allocator",
@@ -11772,7 +11772,7 @@ dependencies = [
 [[package]]
 name = "sc-executor-polkavm"
 version = "0.44.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "polkavm",
@@ -11784,7 +11784,7 @@ dependencies = [
 [[package]]
 name = "sc-executor-wasmtime"
 version = "0.47.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "anyhow",
  "log",
@@ -11800,7 +11800,7 @@ dependencies = [
 [[package]]
 name = "sc-informant"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "console",
  "futures",
@@ -11816,7 +11816,7 @@ dependencies = [
 [[package]]
 name = "sc-keystore"
 version = "42.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "parking_lot 0.12.5",
@@ -11830,7 +11830,7 @@ dependencies = [
 [[package]]
 name = "sc-mixnet"
 version = "0.28.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "arrayvec 0.7.8",
@@ -11858,7 +11858,7 @@ dependencies = [
 [[package]]
 name = "sc-network"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "async-channel 1.9.0",
@@ -11894,7 +11894,7 @@ dependencies = [
  "sp-arithmetic",
  "sp-blockchain",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-runtime",
  "substrate-prometheus-endpoint",
  "thiserror 1.0.69",
@@ -11909,7 +11909,7 @@ dependencies = [
 [[package]]
 name = "sc-network-common"
 version = "0.55.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bitflags 1.3.2",
  "parity-scale-codec",
@@ -11919,7 +11919,7 @@ dependencies = [
 [[package]]
 name = "sc-network-gossip"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "ahash 0.8.12",
  "futures",
@@ -11938,7 +11938,7 @@ dependencies = [
 [[package]]
 name = "sc-network-light"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "async-channel 1.9.0",
@@ -11959,7 +11959,7 @@ dependencies = [
 [[package]]
 name = "sc-network-statement"
 version = "0.41.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "async-channel 1.9.0",
@@ -11983,7 +11983,7 @@ dependencies = [
 [[package]]
 name = "sc-network-sync"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "async-channel 1.9.0",
@@ -12018,7 +12018,7 @@ dependencies = [
 [[package]]
 name = "sc-network-transactions"
 version = "0.57.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "futures",
@@ -12037,7 +12037,7 @@ dependencies = [
 [[package]]
 name = "sc-network-types"
 version = "0.22.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bs58",
  "bytes",
@@ -12058,7 +12058,7 @@ dependencies = [
 [[package]]
 name = "sc-offchain"
 version = "53.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bytes",
  "fnv",
@@ -12092,7 +12092,7 @@ dependencies = [
 [[package]]
 name = "sc-proposer-metrics"
 version = "0.17.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "substrate-prometheus-endpoint",
@@ -12101,7 +12101,7 @@ dependencies = [
 [[package]]
 name = "sc-rpc"
 version = "54.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-channel 1.9.0",
  "futures",
@@ -12135,7 +12135,7 @@ dependencies = [
 [[package]]
 name = "sc-rpc-api"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "jsonrpsee",
  "parity-scale-codec",
@@ -12156,7 +12156,7 @@ dependencies = [
 [[package]]
 name = "sc-rpc-server"
 version = "31.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "dyn-clone",
  "forwarded-header-value",
@@ -12183,7 +12183,7 @@ dependencies = [
 [[package]]
 name = "sc-rpc-spec-v2"
 version = "0.59.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "cid",
@@ -12219,13 +12219,13 @@ dependencies = [
 [[package]]
 name = "sc-runtime-utilities"
 version = "0.10.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "sc-executor",
  "sc-executor-common",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-state-machine",
  "sp-wasm-interface",
  "thiserror 1.0.69",
@@ -12234,7 +12234,7 @@ dependencies = [
 [[package]]
 name = "sc-service"
 version = "0.60.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "directories",
@@ -12298,7 +12298,7 @@ dependencies = [
 [[package]]
 name = "sc-state-db"
 version = "0.45.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "parity-scale-codec",
@@ -12309,7 +12309,7 @@ dependencies = [
 [[package]]
 name = "sc-statement-store"
 version = "30.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-channel 1.9.0",
  "futures",
@@ -12334,7 +12334,7 @@ dependencies = [
 [[package]]
 name = "sc-storage-monitor"
 version = "0.31.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "clap",
  "fs4",
@@ -12347,7 +12347,7 @@ dependencies = [
 [[package]]
 name = "sc-sync-state-rpc"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "jsonrpsee",
  "parity-scale-codec",
@@ -12366,7 +12366,7 @@ dependencies = [
 [[package]]
 name = "sc-sysinfo"
 version = "50.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "derive_more 0.99.20",
  "futures",
@@ -12379,14 +12379,14 @@ dependencies = [
  "serde",
  "serde_json",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-io",
 ]
 
 [[package]]
 name = "sc-telemetry"
 version = "33.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "chrono",
  "futures",
@@ -12406,7 +12406,7 @@ dependencies = [
 [[package]]
 name = "sc-tracing"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "chrono",
  "console",
@@ -12435,7 +12435,7 @@ dependencies = [
 [[package]]
 name = "sc-tracing-proc-macro"
 version = "11.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-crate 3.5.0",
  "proc-macro2",
@@ -12446,7 +12446,7 @@ dependencies = [
 [[package]]
 name = "sc-transaction-pool"
 version = "47.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -12463,7 +12463,7 @@ dependencies = [
  "sp-api",
  "sp-blockchain",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-runtime",
  "sp-tracing",
  "sp-transaction-pool",
@@ -12478,7 +12478,7 @@ dependencies = [
 [[package]]
 name = "sc-transaction-pool-api"
 version = "46.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -12496,7 +12496,7 @@ dependencies = [
 [[package]]
 name = "sc-utils"
 version = "23.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-channel 1.9.0",
  "futures",
@@ -12510,7 +12510,7 @@ dependencies = [
 [[package]]
 name = "sc-virtualization"
 version = "0.3.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "polkavm",
@@ -13804,7 +13804,7 @@ dependencies = [
 [[package]]
 name = "sp-api"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "hash-db",
@@ -13826,7 +13826,7 @@ dependencies = [
 [[package]]
 name = "sp-api-proc-macro"
 version = "29.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "Inflector",
  "blake2 0.10.6",
@@ -13840,7 +13840,7 @@ dependencies = [
 [[package]]
 name = "sp-application-crypto"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -13852,7 +13852,7 @@ dependencies = [
 [[package]]
 name = "sp-arithmetic"
 version = "23.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "integer-sqrt",
@@ -13866,7 +13866,7 @@ dependencies = [
 [[package]]
 name = "sp-authority-discovery"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -13878,7 +13878,7 @@ dependencies = [
 [[package]]
 name = "sp-block-builder"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "sp-api",
@@ -13889,7 +13889,7 @@ dependencies = [
 [[package]]
 name = "sp-blockchain"
 version = "46.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "futures",
  "parity-scale-codec",
@@ -13908,7 +13908,7 @@ dependencies = [
 [[package]]
 name = "sp-consensus"
 version = "0.49.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "futures",
@@ -13925,7 +13925,7 @@ dependencies = [
 [[package]]
 name = "sp-consensus-aura"
 version = "0.49.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "parity-scale-codec",
@@ -13941,7 +13941,7 @@ dependencies = [
 [[package]]
 name = "sp-consensus-babe"
 version = "0.49.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "parity-scale-codec",
@@ -13959,7 +13959,7 @@ dependencies = [
 [[package]]
 name = "sp-consensus-grandpa"
 version = "30.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "finality-grandpa",
  "log",
@@ -13976,7 +13976,7 @@ dependencies = [
 [[package]]
 name = "sp-consensus-slots"
 version = "0.49.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -13987,7 +13987,7 @@ dependencies = [
 [[package]]
 name = "sp-core"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "ark-vrf",
  "array-bytes 7.1.0",
@@ -14018,7 +14018,7 @@ dependencies = [
  "secrecy 0.8.0",
  "serde",
  "sha2 0.10.9",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-debug-derive",
  "sp-externalities",
  "sp-std",
@@ -14048,7 +14048,7 @@ dependencies = [
 [[package]]
 name = "sp-crypto-hashing"
 version = "0.1.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "blake2b_simd",
  "byteorder",
@@ -14061,17 +14061,17 @@ dependencies = [
 [[package]]
 name = "sp-crypto-hashing-proc-macro"
 version = "0.1.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "quote",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "syn 2.0.119",
 ]
 
 [[package]]
 name = "sp-database"
 version = "10.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "kvdb",
  "parking_lot 0.12.5",
@@ -14080,7 +14080,7 @@ dependencies = [
 [[package]]
 name = "sp-debug-derive"
 version = "14.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "proc-macro-warning",
  "proc-macro2",
@@ -14091,7 +14091,7 @@ dependencies = [
 [[package]]
 name = "sp-externalities"
 version = "0.34.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "environmental",
  "parity-scale-codec",
@@ -14101,7 +14101,7 @@ dependencies = [
 [[package]]
 name = "sp-genesis-builder"
 version = "0.24.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -14113,7 +14113,7 @@ dependencies = [
 [[package]]
 name = "sp-inherents"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "impl-trait-for-tuples",
@@ -14126,7 +14126,7 @@ dependencies = [
 [[package]]
 name = "sp-io"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bytes",
  "docify",
@@ -14138,7 +14138,7 @@ dependencies = [
  "rustversion",
  "secp256k1 0.28.2",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-externalities",
  "sp-keystore",
  "sp-runtime-interface",
@@ -14152,7 +14152,7 @@ dependencies = [
 [[package]]
 name = "sp-keyring"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "sp-core",
  "sp-runtime",
@@ -14162,7 +14162,7 @@ dependencies = [
 [[package]]
 name = "sp-keystore"
 version = "0.49.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "parking_lot 0.12.5",
@@ -14173,7 +14173,7 @@ dependencies = [
 [[package]]
 name = "sp-maybe-compressed-blob"
 version = "11.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "thiserror 1.0.69",
  "zstd",
@@ -14182,7 +14182,7 @@ dependencies = [
 [[package]]
 name = "sp-metadata-ir"
 version = "0.15.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "derive-where",
  "frame-metadata",
@@ -14193,7 +14193,7 @@ dependencies = [
 [[package]]
 name = "sp-mixnet"
 version = "0.21.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -14204,7 +14204,7 @@ dependencies = [
 [[package]]
 name = "sp-mmr-primitives"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "parity-scale-codec",
@@ -14221,7 +14221,7 @@ dependencies = [
 [[package]]
 name = "sp-npos-elections"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -14234,7 +14234,7 @@ dependencies = [
 [[package]]
 name = "sp-offchain"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "sp-api",
  "sp-core",
@@ -14244,7 +14244,7 @@ dependencies = [
 [[package]]
 name = "sp-panic-handler"
 version = "13.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "backtrace",
  "regex",
@@ -14253,7 +14253,7 @@ dependencies = [
 [[package]]
 name = "sp-rpc"
 version = "41.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "rustc-hash 1.1.0",
  "serde",
@@ -14263,7 +14263,7 @@ dependencies = [
 [[package]]
 name = "sp-runtime"
 version = "48.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "binary-merkle-tree",
  "bytes",
@@ -14294,7 +14294,7 @@ dependencies = [
 [[package]]
 name = "sp-runtime-interface"
 version = "37.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bytes",
  "impl-trait-for-tuples",
@@ -14312,7 +14312,7 @@ dependencies = [
 [[package]]
 name = "sp-runtime-interface-proc-macro"
 version = "17.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "Inflector",
  "expander",
@@ -14325,7 +14325,7 @@ dependencies = [
 [[package]]
 name = "sp-session"
 version = "45.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "scale-info",
@@ -14339,7 +14339,7 @@ dependencies = [
 [[package]]
 name = "sp-staking"
 version = "45.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "impl-trait-for-tuples",
  "parity-scale-codec",
@@ -14352,7 +14352,7 @@ dependencies = [
 [[package]]
 name = "sp-state-machine"
 version = "0.53.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "hash-db",
  "log",
@@ -14372,7 +14372,7 @@ dependencies = [
 [[package]]
 name = "sp-statement-store"
 version = "28.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "aes-gcm",
  "curve25519-dalek",
@@ -14387,7 +14387,7 @@ dependencies = [
  "sp-api",
  "sp-application-crypto",
  "sp-core",
- "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1)",
+ "sp-crypto-hashing 0.1.0 (git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed)",
  "sp-externalities",
  "sp-runtime",
  "sp-runtime-interface",
@@ -14398,12 +14398,12 @@ dependencies = [
 [[package]]
 name = "sp-std"
 version = "14.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 
 [[package]]
 name = "sp-storage"
 version = "25.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "impl-serde",
  "parity-scale-codec",
@@ -14415,7 +14415,7 @@ dependencies = [
 [[package]]
 name = "sp-timestamp"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "parity-scale-codec",
@@ -14427,7 +14427,7 @@ dependencies = [
 [[package]]
 name = "sp-tracing"
 version = "16.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "regex",
@@ -14439,7 +14439,7 @@ dependencies = [
 [[package]]
 name = "sp-transaction-pool"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "sp-api",
  "sp-runtime",
@@ -14448,7 +14448,7 @@ dependencies = [
 [[package]]
 name = "sp-transaction-storage-proof"
 version = "43.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "parity-scale-codec",
@@ -14463,7 +14463,7 @@ dependencies = [
 [[package]]
 name = "sp-trie"
 version = "46.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "ahash 0.8.12",
  "foldhash 0.1.5",
@@ -14488,7 +14488,7 @@ dependencies = [
 [[package]]
 name = "sp-version"
 version = "46.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "impl-serde",
  "parity-scale-codec",
@@ -14506,7 +14506,7 @@ dependencies = [
 [[package]]
 name = "sp-version-proc-macro"
 version = "13.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "parity-scale-codec",
  "proc-macro-warning",
@@ -14518,7 +14518,7 @@ dependencies = [
 [[package]]
 name = "sp-virtualization"
 version = "0.4.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "log",
  "num_enum 0.7.6",
@@ -14532,7 +14532,7 @@ dependencies = [
 [[package]]
 name = "sp-wasm-interface"
 version = "27.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "anyhow",
  "impl-trait-for-tuples",
@@ -14544,7 +14544,7 @@ dependencies = [
 [[package]]
 name = "sp-weights"
 version = "36.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "bounded-collections",
  "parity-scale-codec",
@@ -15148,7 +15148,7 @@ checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 [[package]]
 name = "staging-xcm"
 version = "24.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "array-bytes 7.1.0",
  "bounded-collections",
@@ -15169,7 +15169,7 @@ dependencies = [
 [[package]]
 name = "staging-xcm-builder"
 version = "29.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "environmental",
  "frame-support",
@@ -15194,7 +15194,7 @@ dependencies = [
 [[package]]
 name = "staging-xcm-executor"
 version = "28.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "environmental",
  "frame-benchmarking",
@@ -15357,7 +15357,7 @@ dependencies = [
 [[package]]
 name = "substrate-bip39"
 version = "0.4.7"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "hmac 0.12.1",
  "pbkdf2",
@@ -15385,12 +15385,12 @@ dependencies = [
 [[package]]
 name = "substrate-build-script-utils"
 version = "11.0.3"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 
 [[package]]
 name = "substrate-frame-rpc-system"
 version = "53.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "docify",
  "frame-system-rpc-runtime-api",
@@ -15410,7 +15410,7 @@ dependencies = [
 [[package]]
 name = "substrate-prometheus-endpoint"
 version = "0.17.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "http-body-util",
  "hyper 1.11.0",
@@ -15424,7 +15424,7 @@ dependencies = [
 [[package]]
 name = "substrate-rpc-client"
 version = "0.58.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "async-trait",
  "jsonrpsee",
@@ -15437,7 +15437,7 @@ dependencies = [
 [[package]]
 name = "substrate-state-trie-migration-rpc"
 version = "52.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "jsonrpsee",
  "parity-scale-codec",
@@ -15454,7 +15454,7 @@ dependencies = [
 [[package]]
 name = "substrate-wasm-builder"
 version = "34.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "build-helper",
  "cargo_metadata 0.15.4",
@@ -16448,7 +16448,7 @@ dependencies = [
 [[package]]
 name = "tracing-gum"
 version = "26.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "coarsetime",
  "polkadot-primitives",
@@ -16459,7 +16459,7 @@ dependencies = [
 [[package]]
 name = "tracing-gum-proc-macro"
 version = "5.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "expander",
  "proc-macro-crate 3.5.0",
@@ -18123,7 +18123,7 @@ dependencies = [
 [[package]]
 name = "xcm-procedural"
 version = "7.0.0"
-source = "git+https://github.com/availproject/polkadot-sdk.git?tag=polkadot-1.24.0-patch-1#26b61a91aea7eb0d4e48a6335e3aa29b47493da1"
+source = "git+https://github.com/availproject/polkadot-sdk.git?rev=89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed#89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed"
 dependencies = [
  "Inflector",
  "proc-macro2",

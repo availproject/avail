@@ -35,6 +35,8 @@ mod genesis_config_presets;
 pub mod impls;
 #[cfg(test)]
 mod impls_tests;
+#[cfg(test)]
+mod bls_signature_tests;
 mod primitives;
 pub mod transaction_filter;
 mod version;
