@@ -1,0 +1,22 @@
+[package]
+name = "bls-demo"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1"
+clap = { workspace = true }
+codec = { package = "parity-scale-codec", version = "3", features = ["derive"] }
+da-runtime = { workspace = true, features = ["std"] }
+frame-system = { workspace = true, features = ["std"] }
+hex = "0.4"
+jsonrpsee = { workspace = true, features = ["ws-client"] }
+pallet-balances = { workspace = true, features = ["std"] }
+pallet-transaction-payment = { workspace = true, features = ["std"] }
+serde_json = { workspace = true, features = ["std"] }
+sp-core = { workspace = true, features = ["std", "bls-experimental"] }
+sp-io = { workspace = true, features = ["std"] }
+sp-runtime = { workspace = true, features = ["std"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+

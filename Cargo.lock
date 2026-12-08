@@ -1830,6 +1830,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "bls-demo"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "da-runtime",
+ "frame-system",
+ "hex",
+ "jsonrpsee",
+ "pallet-balances",
+ "pallet-transaction-payment",
+ "parity-scale-codec",
+ "serde_json",
+ "sp-core",
+ "sp-io",
+ "sp-runtime",
+ "tokio",
+]
+
+[[package]]
 name = "bounded-collections"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
