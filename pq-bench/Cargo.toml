@@ -1,0 +1,44 @@
+[package]
+name = "pq-bench"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+ark-bls12-381 = "0.5"
+ark-bn254 = "0.5"
+ark-ec = "0.5"
+ark-ff = "0.5"
+ark-groth16 = "0.5"
+ark-relations = "0.5"
+ark-serialize = "0.5"
+ark-snark = "0.5"
+ark-std = "0.5"
+avail-core = { git = "https://github.com/availproject/avail-core.git", branch = "ghali/pq" }
+avail-fri = { git = "https://github.com/availproject/avail-core.git", branch = "ghali/pq", features = ["bench", "parallel"] }
+avail-lean-xmss = { package = "lean-xmss", git = "https://github.com/availproject/pqc-bench", rev = "a8cc04376d03452909b373c113b5f93c8ab3d295", features = ["signing"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+codec = { package = "parity-scale-codec", version = "3", features = ["derive"] }
+keccak256 = { git = "https://github.com/leanEthereum/leanVM", rev = "7ae421fbc928e4e561daef4afee31d809a3e180d", features = ["std"] }
+lean-xmss-leanvm-host = { git = "https://github.com/availproject/pqc-bench", rev = "a8cc04376d03452909b373c113b5f93c8ab3d295", features = ["experimental-prover"] }
+lean_sphincs = { git = "https://github.com/leanEthereum/leanVM", rev = "7ae421fbc928e4e561daef4afee31d809a3e180d" }
+lean_vrf = { git = "https://github.com/leanEthereum/leanVM", rev = "7ae421fbc928e4e561daef4afee31d809a3e180d" }
+leansig = { git = "https://github.com/leanEthereum/leanSig", rev = "c08a3bae74b0d85379cab72dcbefa4091546ecbb" }
+leansig_poseidon2 = { package = "leansig", git = "https://github.com/leanEthereum/leanSig", rev = "f47734844ed1a125d2eb22e693132701893ab400" }
+pqcrypto-falcon = "0.4"
+pqcrypto-mldsa = "0.1"
+pqcrypto-traits = "0.3"
+rand = "0.9"
+rand10 = { package = "rand", version = "0.10" }
+rayon = "1"
+serde_json = "1"
+sha2 = "0.10"
+sha3 = "0.10"
+slh-dsa = "0.2"
+sp-core = { git = "https://github.com/availproject/polkadot-sdk.git", branch = "ghali/pq", features = ["std"] }
+sp-crypto-hashing = { git = "https://github.com/availproject/polkadot-sdk.git", branch = "ghali/pq" }
+sp1-verifier = { git = "https://github.com/succinctlabs/sp1.git", rev = "3a98ea24252f1ba91401f25ce7dbcb9eb743d76a", default-features = false }
+ureq = { version = "3", features = ["json"] }
