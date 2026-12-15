@@ -31,14 +31,27 @@ use sp_core::{crypto::KeyTypeId, H256};
 use sp_inherents::{CheckInherentsResult, InherentData};
 use sp_runtime::{
 	traits::{Block as BlockT, Extrinsic as ExtrinsicT, NumberFor},
-	transaction_validity::{TransactionSource, TransactionValidity},
+	transaction_validity::{InvalidTransaction, TransactionSource, TransactionValidity},
 	ApplyExtrinsicResult,
 };
-use sp_std::{borrow::Cow, vec::Vec};
+use sp_std::{borrow::Cow, slice, vec::Vec};
 use sp_version::RuntimeVersion;
 
 type RTExtractor = <Runtime as frame_system::Config>::HeaderExtensionDataFilter;
 type RTExtrinsic = <Runtime as frame_system::Config>::Extrinsic;
+
+fn check_block_depth(tx: &crate::UncheckedExtrinsic) -> Result<(), InvalidTransaction> {
+	use codec::{DecodeLimit, Encode};
+
+	slice::from_ref(tx).using_encoded(|mut bytes| {
+		Vec::<crate::UncheckedExtrinsic>::decode_all_with_depth_limit(
+			sp_api::MAX_EXTRINSIC_DEPTH,
+			&mut bytes,
+		)
+		.map(|_| ())
+		.map_err(|_| InvalidTransaction::Call)
+	})
+}
 
 decl_runtime_apis! {
 	#[api_version(2)]
@@ -110,6 +123,7 @@ impl_runtime_apis! {
 	impl sp_block_builder::BlockBuilder<Block> for Runtime
 	{
 		fn apply_extrinsic(extrinsic: <Block as BlockT>::Extrinsic) -> ApplyExtrinsicResult {
+			check_block_depth(&extrinsic)?;
 			Executive::apply_extrinsic(extrinsic)
 		}
 
@@ -132,6 +146,7 @@ impl_runtime_apis! {
 			tx: <Block as BlockT>::Extrinsic,
 			block_hash: <Block as BlockT>::Hash,
 		) -> TransactionValidity {
+			check_block_depth(&tx)?;
 			Executive::validate_transaction(source, tx, block_hash)
 		}
 	}
